@@ -1,0 +1,109 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
+  <title>퇴근한 밥쭈 · 레시피 재료</title>
+  <style>
+    :root {
+      --bg: #FAF6F1;
+      --card: #FFFFFF;
+      --text: #261F1B;
+      --muted: #76685E;
+      --border: #EAE0D5;
+      --accent: #C94A38;
+      --accent-soft: #FCECE9;
+      --disclosure-bg: #F3ECE3;
+    }
+    @media (prefers-color-scheme: dark) {
+      :root {
+        --bg: #1B1613;
+        --card: #26201C;
+        --text: #F4EDE6;
+        --muted: #B2A396;
+        --border: #382F29;
+        --accent: #E86B58;
+        --accent-soft: #3A2320;
+        --disclosure-bg: #2C241F;
+      }
+    }
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    body {
+      font-family: 'Pretendard', -apple-system, BlinkMacSystemFont, sans-serif;
+      background: var(--bg);
+      color: var(--text);
+      line-height: 1.45;
+      padding: 20px 16px calc(32px + env(safe-area-inset-bottom));
+      -webkit-font-smoothing: antialiased;
+    }
+    .wrap { max-width: 720px; margin: 0 auto; }
+    header { text-align: center; margin-bottom: 16px; }
+    .brand { font-size: 13px; font-weight: 600; color: var(--accent); margin-bottom: 6px; }
+    h1 {
+      font-family: 'Jua', 'Pretendard', sans-serif;
+      font-size: 26px;
+      font-weight: 400;
+      letter-spacing: -0.02em;
+      margin-bottom: 6px;
+    }
+    .sub { font-size: 14px; color: var(--muted); }
+    .disclosure {
+      background: var(--disclosure-bg);
+      border: 1px solid var(--border);
+      border-radius: 12px;
+      padding: 10px 14px;
+      font-size: 12.5px;
+      color: var(--muted);
+      text-align: center;
+      margin-bottom: 18px;
+    }
+    .list { display: grid; grid-template-columns: 1fr; gap: 10px; }
+    .item {
+      display: flex;
+      align-items: center;
+      gap: 14px;
+      background: var(--card);
+      border: 1px solid var(--border);
+      border-radius: 16px;
+      padding: 16px;
+      text-decoration: none;
+      color: inherit;
+      transition: transform 0.12s ease, border-color 0.12s ease;
+    }
+    .item:active { transform: scale(0.985); }
+    .item:hover { border-color: var(--accent); }
+    .emoji { font-size: 28px; flex-shrink: 0; }
+    .info { flex: 1; min-width: 0; }
+    .name { font-size: 16px; font-weight: 700; margin-bottom: 2px; }
+    .desc { font-size: 12.5px; color: var(--muted); }
+    .arrow { font-size: 18px; color: var(--accent); flex-shrink: 0; }
+    footer { text-align: center; margin-top: 22px; font-size: 12px; color: var(--muted); }
+  </style>
+</head>
+<body>
+  <div class="wrap">
+    <header>
+      <div class="brand">퇴근한 밥쭈 · 자취요리</div>
+      <h1>🍳 퇴근한 밥쭈 레시피 재료</h1>
+      <p class="sub">영상에 사용한 재료를 한 번에 모아 뒀어요</p>
+    </header>
+
+    <div class="disclosure">
+      이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.
+    </div>
+
+    <div class="list">
+      <a class="item" href="./creamcheese-tree/">
+        <span class="emoji">🎄</span>
+        <div class="info">
+          <div class="name">🎄 크림치즈트리 재료</div>
+          <div class="desc">5분 완성 크리스마스 연말 디저트 · 재료 7종</div>
+        </div>
+        <span class="arrow">›</span>
+      </a>
+    </div>
+
+    <footer>@babjju.zip · 퇴근한 밥쭈</footer>
+  </div>
+</body>
+</html>

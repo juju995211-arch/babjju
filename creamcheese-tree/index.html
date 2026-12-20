@@ -1,0 +1,243 @@
+<!DOCTYPE html>
+<html lang="ko" data-wide>
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
+  <title>크림치즈트리 재료 · 퇴근한 밥쭈</title>
+  <style>
+    :root {
+      --bg: #FAF6F1;
+      --card: #FFFFFF;
+      --text: #261F1B;
+      --muted: #76685E;
+      --border: #EAE0D5;
+      --accent: #C94A38;
+      --accent-soft: #FCECE9;
+      --disclosure-bg: #F3ECE3;
+    }
+    @media (prefers-color-scheme: dark) {
+      :root {
+        --bg: #1B1613;
+        --card: #26201C;
+        --text: #F4EDE6;
+        --muted: #B2A396;
+        --border: #382F29;
+        --accent: #E86B58;
+        --accent-soft: #3A2320;
+        --disclosure-bg: #2C241F;
+      }
+    }
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    body {
+      font-family: 'Pretendard', -apple-system, BlinkMacSystemFont, sans-serif;
+      background: var(--bg);
+      color: var(--text);
+      line-height: 1.45;
+      padding: 20px 16px calc(32px + env(safe-area-inset-bottom));
+      -webkit-font-smoothing: antialiased;
+    }
+    .wrap {
+      max-width: 720px;
+      margin: 0 auto;
+    }
+    header {
+      text-align: center;
+      margin-bottom: 16px;
+    }
+    .brand {
+      font-size: 13px;
+      font-weight: 600;
+      color: var(--accent);
+      margin-bottom: 6px;
+    }
+    h1 {
+      font-family: 'Jua', 'Pretendard', sans-serif;
+      font-size: 26px;
+      font-weight: 400;
+      letter-spacing: -0.02em;
+      margin-bottom: 6px;
+    }
+    .sub {
+      font-size: 14px;
+      color: var(--muted);
+    }
+    .disclosure {
+      background: var(--disclosure-bg);
+      border: 1px solid var(--border);
+      border-radius: 12px;
+      padding: 10px 14px;
+      font-size: 12.5px;
+      color: var(--muted);
+      text-align: center;
+      margin-bottom: 18px;
+    }
+    .grid {
+      display: grid;
+      grid-template-columns: 1fr;
+      gap: 10px;
+    }
+    @media (min-width: 600px) {
+      .grid {
+        grid-template-columns: 1fr 1fr;
+        gap: 12px;
+      }
+    }
+    .item {
+      display: flex;
+      align-items: center;
+      gap: 14px;
+      background: var(--card);
+      border: 1px solid var(--border);
+      border-radius: 16px;
+      padding: 12px;
+      text-decoration: none;
+      color: inherit;
+      min-height: 84px;
+      transition: transform 0.12s ease, border-color 0.12s ease;
+    }
+    .item:active {
+      transform: scale(0.985);
+    }
+    .item:hover {
+      border-color: var(--accent);
+    }
+    .thumb {
+      width: 64px;
+      height: 64px;
+      border-radius: 12px;
+      object-fit: cover;
+      background: #FFF;
+      border: 1px solid var(--border);
+      flex-shrink: 0;
+    }
+    .info {
+      flex: 1;
+      min-width: 0;
+    }
+    .name {
+      font-size: 15.5px;
+      font-weight: 700;
+      margin-bottom: 2px;
+      white-space: nowrap;
+      overflow: hidden;
+      text-overflow: ellipsis;
+    }
+    .spec {
+      font-size: 12.5px;
+      color: var(--muted);
+      margin-bottom: 4px;
+      white-space: nowrap;
+      overflow: hidden;
+      text-overflow: ellipsis;
+    }
+    .price {
+      font-size: 13.5px;
+      font-weight: 700;
+      color: var(--accent);
+    }
+    .cta {
+      font-size: 12.5px;
+      font-weight: 600;
+      background: var(--accent-soft);
+      color: var(--accent);
+      padding: 8px 11px;
+      border-radius: 10px;
+      white-space: nowrap;
+      flex-shrink: 0;
+    }
+    footer {
+      text-align: center;
+      margin-top: 22px;
+      font-size: 12px;
+      color: var(--muted);
+    }
+  </style>
+</head>
+<body>
+  <div class="wrap">
+    <header>
+      <div class="brand">퇴근한 밥쭈 · 자취요리</div>
+      <h1>🎄 크림치즈트리 재료</h1>
+      <p class="sub">레시피에 사용한 로켓배송·로켓프레시 재료 7종이에요</p>
+    </header>
+
+    <div class="disclosure">
+      이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.
+    </div>
+
+    <div class="grid">
+      <a class="item" href="https://link.coupang.com/a/jCXm1YuyD6" target="_blank" rel="noopener noreferrer">
+        <img class="thumb" src="thumbs/1_creamcheese.jpg" alt="필라델피아 크림치즈" />
+        <div class="info">
+          <div class="name">🧀 필라델피아 크림치즈</div>
+          <div class="spec">190g 1개입 · 로켓프레시</div>
+          <div class="price">5,070원</div>
+        </div>
+        <span class="cta">보기 ›</span>
+      </a>
+
+      <a class="item" href="https://link.coupang.com/a/jCXoFJGGL6" target="_blank" rel="noopener noreferrer">
+        <img class="thumb" src="thumbs/2_bacon.jpg" alt="곰곰 담백한 베이컨" />
+        <div class="info">
+          <div class="name">🥓 베이컨</div>
+          <div class="spec">곰곰 담백한 베이컨 130g×2</div>
+          <div class="price">4,590원</div>
+        </div>
+        <span class="cta">보기 ›</span>
+      </a>
+
+      <a class="item" href="https://link.coupang.com/a/jCXp83pNcW" target="_blank" rel="noopener noreferrer">
+        <img class="thumb" src="thumbs/3_scallion.jpg" alt="국내산 깐쪽파" />
+        <div class="info">
+          <div class="name">🌿 쪽파</div>
+          <div class="spec">국내산 깐쪽파 200g</div>
+          <div class="price">3,570원</div>
+        </div>
+        <span class="cta">보기 ›</span>
+      </a>
+
+      <a class="item" href="https://link.coupang.com/a/jCXrpBNhNA" target="_blank" rel="noopener noreferrer">
+        <img class="thumb" src="thumbs/4_allulose.jpg" alt="마이노멀 알룰로스" />
+        <div class="info">
+          <div class="name">🍯 알룰로스</div>
+          <div class="spec">마이노멀 저당 알룰로스 500g</div>
+          <div class="price">7,980원</div>
+        </div>
+        <span class="cta">보기 ›</span>
+      </a>
+
+      <a class="item" href="https://link.coupang.com/a/jCXsYl8BHg" target="_blank" rel="noopener noreferrer">
+        <img class="thumb" src="thumbs/5_pomegranate.jpg" alt="POM 원더풀 석류" />
+        <div class="info">
+          <div class="name">🍒 석류</div>
+          <div class="spec">POM 원더풀 석류 프레시컷 120g</div>
+          <div class="price">4,580원</div>
+        </div>
+        <span class="cta">보기 ›</span>
+      </a>
+
+      <a class="item" href="https://link.coupang.com/a/jCXul8uU1Y" target="_blank" rel="noopener noreferrer">
+        <img class="thumb" src="thumbs/6_cheddar.jpg" alt="곰곰 데일리 체다치즈 슬라이스" />
+        <div class="info">
+          <div class="name">🧀 슬라이스 체다치즈</div>
+          <div class="spec">곰곰 데일리 체다 18g×10매</div>
+          <div class="price">2,580원</div>
+        </div>
+        <span class="cta">보기 ›</span>
+      </a>
+
+      <a class="item" href="https://link.coupang.com/a/jCXvGjyPx6" target="_blank" rel="noopener noreferrer">
+        <img class="thumb" src="thumbs/7_cracker.jpg" alt="참크래커" />
+        <div class="info">
+          <div class="name">🍪 크래커</div>
+          <div class="spec">참크래커 280g×2</div>
+          <div class="price">6,000원</div>
+        </div>
+        <span class="cta">보기 ›</span>
+      </a>
+    </div>
+
+    <footer>@babjju.zip · 퇴근한 밥쭈</footer>
+  </div>
+</body>
+</html>
