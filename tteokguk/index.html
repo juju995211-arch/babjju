@@ -1,0 +1,207 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
+  <title>5분 떡국 재료 · 퇴근한 밥쭈</title>
+  <style>
+    :root {
+      --bg: #FAF6F1;
+      --card: #FFFFFF;
+      --text: #261F1B;
+      --muted: #76685E;
+      --border: #EAE0D5;
+      --accent: #C94A38;
+      --accent-soft: #FCECE9;
+      --disclosure-bg: #F3ECE3;
+    }
+    @media (prefers-color-scheme: dark) {
+      :root {
+        --bg: #1B1613;
+        --card: #26201C;
+        --text: #F4EDE6;
+        --muted: #B2A396;
+        --border: #382F29;
+        --accent: #E86B58;
+        --accent-soft: #3A2320;
+        --disclosure-bg: #2C241F;
+      }
+    }
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    body {
+      font-family: 'Pretendard', -apple-system, BlinkMacSystemFont, sans-serif;
+      background: var(--bg);
+      color: var(--text);
+      line-height: 1.45;
+      padding: 20px 16px calc(32px + env(safe-area-inset-bottom));
+      -webkit-font-smoothing: antialiased;
+    }
+    .wrap { max-width: 640px; margin: 0 auto; }
+    header { text-align: center; margin-bottom: 16px; }
+    .brand { font-size: 13px; font-weight: 600; color: var(--accent); margin-bottom: 6px; }
+    h1 {
+      font-family: 'Jua', 'Pretendard', sans-serif;
+      font-size: 26px;
+      font-weight: 400;
+      letter-spacing: -0.02em;
+      margin-bottom: 6px;
+    }
+    .sub { font-size: 14px; color: var(--muted); }
+    .disclosure {
+      background: var(--disclosure-bg);
+      border: 1px solid var(--border);
+      border-radius: 12px;
+      padding: 10px 14px;
+      font-size: 12.5px;
+      color: var(--muted);
+      text-align: center;
+      margin-bottom: 18px;
+    }
+    .grid { display: grid; grid-template-columns: 1fr; gap: 10px; }
+    .item {
+      display: flex;
+      align-items: center;
+      gap: 14px;
+      background: var(--card);
+      border: 1px solid var(--border);
+      border-radius: 16px;
+      padding: 14px 14px 14px 16px;
+      text-decoration: none;
+      color: inherit;
+      min-height: 78px;
+      transition: transform 0.12s ease, border-color 0.12s ease;
+    }
+    .item:active { transform: scale(0.985); }
+    .item:hover { border-color: var(--accent); }
+    .emoji {
+      width: 46px;
+      height: 46px;
+      border-radius: 12px;
+      background: var(--accent-soft);
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      font-size: 25px;
+      flex-shrink: 0;
+    }
+    .info { flex: 1; min-width: 0; }
+    .name { font-size: 15.5px; font-weight: 700; margin-bottom: 2px; }
+    .spec {
+      font-size: 12.5px;
+      color: var(--muted);
+      margin-bottom: 4px;
+      white-space: nowrap;
+      overflow: hidden;
+      text-overflow: ellipsis;
+    }
+    .price { font-size: 13.5px; font-weight: 700; color: var(--accent); }
+    .cta {
+      font-size: 12.5px;
+      font-weight: 600;
+      background: var(--accent-soft);
+      color: var(--accent);
+      padding: 8px 11px;
+      border-radius: 10px;
+      white-space: nowrap;
+      flex-shrink: 0;
+    }
+    footer {
+      text-align: center;
+      margin-top: 22px;
+      font-size: 12px;
+      color: var(--muted);
+      line-height: 1.7;
+    }
+  </style>
+</head>
+<body>
+  <div class="wrap">
+    <header>
+      <div class="brand">퇴근한 밥쭈 · 자취요리</div>
+      <h1>🍲 5분 떡국 재료</h1>
+      <p class="sub">물 + 참치액 + 국간장으로 끓이는 초간단 떡국 · 사용한 재료 7종이에요</p>
+    </header>
+
+    <div class="disclosure">
+      이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.
+    </div>
+
+    <div class="grid">
+      <a class="item" href="https://link.coupang.com/a/jTeeGMXi56" target="_blank" rel="noopener noreferrer">
+        <span class="emoji">🍚</span>
+        <div class="info">
+          <div class="name">떡국떡</div>
+          <div class="spec">농협 우리쌀로 만든 떡국떡, 1kg · 국산 쌀 떡국떡 · 로켓배송</div>
+          <div class="price">6,800원</div>
+        </div>
+        <span class="cta">보기 ›</span>
+      </a>
+
+      <a class="item" href="https://link.coupang.com/a/jTeqh942Ts" target="_blank" rel="noopener noreferrer">
+        <span class="emoji">🍙</span>
+        <div class="info">
+          <div class="name">김가루</div>
+          <div class="spec">광천김 소문난 김가루, 70g, 2개 · 고명으로 솔솔 · 로켓배송</div>
+          <div class="price">6,560원</div>
+        </div>
+        <span class="cta">보기 ›</span>
+      </a>
+
+      <a class="item" href="https://link.coupang.com/a/jKXbw7GXBc" target="_blank" rel="noopener noreferrer">
+        <span class="emoji">🥚</span>
+        <div class="info">
+          <div class="name">계란</div>
+          <div class="spec">곰곰 1+등급 무항생제 특란, 10구 · 지단·풀어 넣기 · 로켓배송</div>
+          <div class="price">4,340원</div>
+        </div>
+        <span class="cta">보기 ›</span>
+      </a>
+
+      <a class="item" href="https://link.coupang.com/a/jTeig6hlaS" target="_blank" rel="noopener noreferrer">
+        <span class="emoji">🌿</span>
+        <div class="info">
+          <div class="name">대파</div>
+          <div class="spec">국내산 깐대파, 500g, 1개 · 송송 썰어 넣기 · 로켓배송</div>
+          <div class="price">3,780원</div>
+        </div>
+        <span class="cta">보기 ›</span>
+      </a>
+
+      <a class="item" href="https://link.coupang.com/a/jRNTsl61Ku" target="_blank" rel="noopener noreferrer">
+        <span class="emoji">🧂</span>
+        <div class="info">
+          <div class="name">후추</div>
+          <div class="spec">오뚜기 순후추 100g (노란 뚜껑) · 마지막에 솔솔 · 로켓배송</div>
+          <div class="price">6,650원</div>
+        </div>
+        <span class="cta">보기 ›</span>
+      </a>
+
+      <a class="item" href="https://link.coupang.com/a/jTelTpD45Q" target="_blank" rel="noopener noreferrer">
+        <span class="emoji">🐟</span>
+        <div class="info">
+          <div class="name">참치액</div>
+          <div class="spec">한라식품 참치액, 500ml, 1개 · 깊은 감칠맛 베이스 · 로켓배송</div>
+          <div class="price">6,740원</div>
+        </div>
+        <span class="cta">보기 ›</span>
+      </a>
+
+      <a class="item" href="https://link.coupang.com/a/jTenYFJp9M" target="_blank" rel="noopener noreferrer">
+        <span class="emoji">🥄</span>
+        <div class="info">
+          <div class="name">국간장</div>
+          <div class="spec">샘표 맑은 조선간장, 500ml, 1개 · 간 맞추기 · 로켓배송</div>
+          <div class="price">5,940원</div>
+        </div>
+        <span class="cta">보기 ›</span>
+      </a>
+    </div>
+
+    <footer>
+      @babjju.zip · 퇴근한 밥쭈<br />
+      가격은 쿠팡 기준이며 변동될 수 있어요
+    </footer>
+  </div>
+</body>
+</html>
